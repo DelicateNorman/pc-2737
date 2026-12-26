@@ -1,0 +1,3 @@
+height test upper bound: -78079/1047200
+coefficient test separation: 6713/502400
+four changes of parameter, signs or size rejected
